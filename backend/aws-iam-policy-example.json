@@ -1,0 +1,32 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "QuadGuardDynamoDBAccess",
+      "Effect": "Allow",
+      "Action": [
+        "dynamodb:GetItem",
+        "dynamodb:PutItem",
+        "dynamodb:UpdateItem",
+        "dynamodb:DeleteItem",
+        "dynamodb:Scan"
+      ],
+      "Resource": [
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardUsers",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardSites",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardViewpoints",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardProgress",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardMaterials",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardAlerts",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardReports",
+        "arn:aws:dynamodb:ap-southeast-2:ACCOUNT_ID:table/QuadGuardSettings"
+      ]
+    },
+    {
+      "Sid": "QuadGuardS3Upload",
+      "Effect": "Allow",
+      "Action": ["s3:PutObject"],
+      "Resource": "arn:aws:s3:::quadguard-mvp-103975473697/quadguard/*"
+    }
+  ]
+}
