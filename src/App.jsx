@@ -1,238 +1,91 @@
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
+import { Routes, Route, Navigate } from "react-router-dom";
 
-import { useState } from "react";
-import {
-  Routes,
-  Route,
-  Navigate,
-  useNavigate,
-} from "react-router-dom";
-
-import api from "./services/api";
-
+import { login, logout, savedUser, getRuns, errorMessage } from "./services/api";
+import { RunContext } from "./lib/run";
 import Layout from "./components/layout/MainLayout";
 import Login from "./pages/Login";
-
-import AdminDashboard from "./pages/AdminDashboard";
-import ProjectManagerDashboard from "./pages/ProjectManagerDashboard";
-import SiteMapping from "./pages/SiteMapping";
-import SiteProgress from "./pages/SiteProgress";
-import Reports from "./pages/Reports";
+import Overview from "./pages/Overview";
+import Inspections from "./pages/Inspections";
 import Alerts from "./pages/Alerts";
-import SettingsPage from "./pages/Settings";
+import Reports from "./pages/Reports";
 
-// ---------------- USER MANAGEMENT ----------------
+// The chart library is large, so the Progress page loads only when opened.
+const Progress = lazy(() => import("./pages/Progress"));
 
-function UserManagement() {
-  return (
-    <div className="rounded-xl border border-slate-200 bg-white p-8 shadow-sm">
-      <h2 className="text-xl font-bold text-slate-800">
-        User Management
-      </h2>
-
-      <p className="mt-2 text-sm text-slate-500">
-        Manage platform users and access.
-      </p>
-    </div>
-  );
-}
-
-// ---------------- MAIN APPLICATION ----------------
-
-function AppContent() {
-  const navigate = useNavigate();
-
-  // Restore existing session only when a backend token exists
-  const [session, setSession] = useState(() => {
-    try {
-      const savedSession = localStorage.getItem("quadguardSession");
-      const savedToken = localStorage.getItem("quadguardToken");
-
-      if (!savedSession || !savedToken) {
-        localStorage.removeItem("quadguardSession");
-        localStorage.removeItem("quadguardToken");
-        return null;
-      }
-
-      const parsedSession = JSON.parse(savedSession);
-
-      if (
-        !parsedSession.email ||
-        !["admin", "projectmanager"].includes(parsedSession.role)
-      ) {
-        localStorage.removeItem("quadguardSession");
-        localStorage.removeItem("quadguardToken");
-        return null;
-      }
-
-      return parsedSession;
-    } catch {
-      localStorage.removeItem("quadguardSession");
-      localStorage.removeItem("quadguardToken");
-      return null;
-    }
-  });
-
-  // ---------------- BACKEND LOGIN ----------------
-
-  const handleLogin = async (email, password) => {
-    try {
-      const response = await api.post("/auth/login", {
-        email: email.trim().toLowerCase(),
-        password,
-      });
-
-      const { token, user } = response.data;
-
-      if (!token || !user) {
-        return "Invalid response received from server.";
-      }
-
-      const userSession = {
-        email: user.email,
-        role: user.role,
-        name: user.name,
-      };
-
-      localStorage.setItem("quadguardToken", token);
-
-      localStorage.setItem(
-        "quadguardSession",
-        JSON.stringify(userSession)
-      );
-
-      setSession(userSession);
-
-      navigate("/", { replace: true });
-
-      return "";
-    } catch (error) {
-      console.error("Login error:", error);
-
-      return (
-        error.response?.data?.message ||
-        "Unable to connect to backend. Please try again."
-      );
-    }
-  };
-
-  // ---------------- LOGOUT ----------------
-
-  const handleLogout = () => {
-    localStorage.removeItem("quadguardToken");
-    localStorage.removeItem("quadguardSession");
-
-    setSession(null);
-
-    navigate("/", { replace: true });
-  };
-
-  // ---------------- LOGIN PAGE ----------------
-
-  if (!session) {
-    return <Login onLogin={handleLogin} />;
-  }
-
-  const isAdmin = session.role === "admin";
-
-  // ---------------- APPLICATION ROUTES ----------------
-
-  return (
-    <Layout user={session} onLogout={handleLogout}>
-      <Routes>
-
-        {/* Dashboard */}
-
-        <Route
-          path="/"
-          element={
-            isAdmin ? (
-              <AdminDashboard />
-            ) : (
-              <ProjectManagerDashboard />
-            )
-          }
-        />
-
-        {/* Site Mapping */}
-
-        <Route
-          path="/site-mapping"
-          element={
-            isAdmin ? (
-              <Navigate to="/" replace />
-            ) : (
-              <SiteMapping />
-            )
-          }
-        />
-
-        {/* Site Progress */}
-
-        <Route
-          path="/site-progress"
-          element={<SiteProgress />}
-        />
-
-        {/* Reports */}
-
-        <Route
-          path="/reports"
-          element={<Reports />}
-        />
-
-        {/* Alerts */}
-
-        <Route
-          path="/alerts"
-          element={
-            isAdmin ? (
-              <Navigate to="/" replace />
-            ) : (
-              <Alerts />
-            )
-          }
-        />
-
-        {/* Settings */}
-
-        <Route
-          path="/settings"
-          element={
-            isAdmin ? (
-              <Navigate to="/" replace />
-            ) : (
-              <SettingsPage />
-            )
-          }
-        />
-
-        {/* User Management */}
-
-        <Route
-          path="/users"
-          element={
-            isAdmin ? (
-              <Navigate to="/" replace />
-            ) : (
-              <UserManagement />
-            )
-          }
-        />
-
-        {/* Invalid Routes */}
-
-        <Route
-          path="*"
-          element={<Navigate to="/" replace />}
-        />
-
-      </Routes>
-    </Layout>
-  );
-}
-
-// ---------------- APP ENTRY ----------------
+const RUN_KEY = "quadguardRun";
 
 export default function App() {
-  return <AppContent />;
+  const [user, setUser] = useState(savedUser);
+  const [runs, setRuns] = useState([]);
+  const [runsError, setRunsError] = useState("");
+  const [runId, setRunId] = useState(() => localStorage.getItem(RUN_KEY));
+
+  const handleLogout = useCallback(() => {
+    logout();
+    setUser(null);
+  }, []);
+
+  useEffect(() => {
+    window.addEventListener("quadguard:logout", handleLogout);
+    return () => window.removeEventListener("quadguard:logout", handleLogout);
+  }, [handleLogout]);
+
+  // Load the run list after login and every 30 s, so new runs appear while the robot is sending.
+  useEffect(() => {
+    if (!user) return;
+    let cancelled = false;
+    const load = () =>
+      getRuns()
+        .then((list) => {
+          if (cancelled) return;
+          setRuns(list);
+          setRunsError("");
+          setRunId((cur) => (cur && list.some((r) => r.run_id === cur) ? cur : list[0]?.run_id || null));
+        })
+        .catch((err) => !cancelled && setRunsError(errorMessage(err)));
+    load();
+    const t = setInterval(load, 30000);
+    return () => {
+      cancelled = true;
+      clearInterval(t);
+    };
+  }, [user]);
+
+  useEffect(() => {
+    if (runId) localStorage.setItem(RUN_KEY, runId);
+  }, [runId]);
+
+  const ctx = useMemo(() => ({ runId, runs, user }), [runId, runs, user]);
+
+  const handleLogin = async (username, password) => {
+    try {
+      setUser(await login(username.trim().toLowerCase(), password));
+      return "";
+    } catch (err) {
+      return errorMessage(err);
+    }
+  };
+
+  if (!user) return <Login onLogin={handleLogin} />;
+
+  return (
+    <RunContext.Provider value={ctx}>
+      <Layout user={user} runs={runs} runId={runId} onRunChange={setRunId} onLogout={handleLogout}>
+        {runsError && <div className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{runsError}</div>}
+        {!runsError && runs.length === 0 ? (
+          <p className="text-sm text-slate-500">No inspection runs found yet. Start the robot simulator to send data.</p>
+        ) : (
+          <Routes>
+            <Route path="/" element={<Overview />} />
+            <Route path="/progress" element={<Suspense fallback={<p className="text-sm text-slate-500">Loading…</p>}><Progress /></Suspense>} />
+            <Route path="/inspections" element={<Inspections />} />
+            <Route path="/alerts" element={<Alerts />} />
+            <Route path="/reports" element={<Reports />} />
+            <Route path="*" element={<Navigate to="/" replace />} />
+          </Routes>
+        )}
+      </Layout>
+    </RunContext.Provider>
+  );
 }

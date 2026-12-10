@@ -1,0 +1,1832 @@
+[
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#001",
+  "result": {
+   "seq": 1,
+   "capture_id": "r1_vp01",
+   "timestamp": "2026-12-03T17:30:40+05:30",
+   "round_id": "r1",
+   "viewpoint_id": "vp01",
+   "inspection_status": "baseline",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 30,
+     "planned": 10.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 37.5,
+     "variance": -7.5,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#002",
+  "result": {
+   "seq": 2,
+   "capture_id": "r1_vp02",
+   "timestamp": "2026-12-03T17:33:00+05:30",
+   "round_id": "r1",
+   "viewpoint_id": "vp02",
+   "inspection_status": "baseline",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 30,
+     "planned": 10.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 37.5,
+     "variance": -7.5,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#003",
+  "result": {
+   "seq": 3,
+   "capture_id": "r1_vp03",
+   "timestamp": "2026-12-03T17:35:20+05:30",
+   "round_id": "r1",
+   "viewpoint_id": "vp03",
+   "inspection_status": "baseline",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 30,
+     "planned": 10.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 37.5,
+     "variance": -7.5,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#004",
+  "result": {
+   "seq": 4,
+   "capture_id": "r1_vp04",
+   "timestamp": "2026-12-03T17:37:40+05:30",
+   "round_id": "r1",
+   "viewpoint_id": "vp04",
+   "inspection_status": "baseline",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 30,
+     "planned": 10.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 37.5,
+     "variance": -7.5,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#005",
+  "result": {
+   "seq": 5,
+   "capture_id": "r1_vp05",
+   "timestamp": "2026-12-03T17:40:00+05:30",
+   "round_id": "r1",
+   "viewpoint_id": "vp05",
+   "inspection_status": "baseline",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 30,
+     "planned": 10.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 37.5,
+     "variance": -7.5,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#006",
+  "result": {
+   "seq": 6,
+   "capture_id": "r1_vp06",
+   "timestamp": "2026-12-03T17:42:20+05:30",
+   "round_id": "r1",
+   "viewpoint_id": "vp06",
+   "inspection_status": "baseline",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 30,
+     "planned": 10.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 37.5,
+     "variance": -7.5,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#007",
+  "result": {
+   "seq": 7,
+   "capture_id": "r2_vp01",
+   "timestamp": "2026-12-04T17:30:40+05:30",
+   "round_id": "r2",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 20.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 50.0,
+     "variance": -20.0,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#008",
+  "result": {
+   "seq": 8,
+   "capture_id": "r2_vp02",
+   "timestamp": "2026-12-04T17:33:00+05:30",
+   "round_id": "r2",
+   "viewpoint_id": "vp02",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 20.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 50.0,
+     "variance": -20.0,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#009",
+  "result": {
+   "seq": 9,
+   "capture_id": "r2_vp03",
+   "timestamp": "2026-12-04T17:35:20+05:30",
+   "round_id": "r2",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 20.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 50.0,
+     "variance": -20.0,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#010",
+  "result": {
+   "seq": 10,
+   "capture_id": "r2_vp04",
+   "timestamp": "2026-12-04T17:37:40+05:30",
+   "round_id": "r2",
+   "viewpoint_id": "vp04",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 20.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 30,
+     "planned": 50.0,
+     "variance": -20.0,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#011",
+  "result": {
+   "seq": 11,
+   "capture_id": "r2_vp05",
+   "timestamp": "2026-12-04T17:40:00+05:30",
+   "round_id": "r2",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 20.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 50.0,
+     "variance": 20.0,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#012",
+  "result": {
+   "seq": 12,
+   "capture_id": "r2_vp06",
+   "timestamp": "2026-12-04T17:42:20+05:30",
+   "round_id": "r2",
+   "viewpoint_id": "vp06",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 20.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 50.0,
+     "variance": 20.0,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#013",
+  "result": {
+   "seq": 13,
+   "capture_id": "r3_vp01",
+   "timestamp": "2026-12-05T17:30:40+05:30",
+   "round_id": "r3",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 30.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 62.5,
+     "variance": 7.5,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#014",
+  "result": {
+   "seq": 14,
+   "capture_id": "r3_vp02",
+   "timestamp": "2026-12-05T17:33:00+05:30",
+   "round_id": "r3",
+   "viewpoint_id": "vp02",
+   "inspection_status": "not_inspected",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "photo unusable after 3 tries",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 30.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 62.5,
+     "variance": 7.5,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#015",
+  "result": {
+   "seq": 15,
+   "capture_id": "r3_vp03",
+   "timestamp": "2026-12-05T17:35:20+05:30",
+   "round_id": "r3",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.05,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 30.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 62.5,
+     "variance": 7.5,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#016",
+  "result": {
+   "seq": 16,
+   "capture_id": "r3_vp04",
+   "timestamp": "2026-12-05T17:37:40+05:30",
+   "round_id": "r3",
+   "viewpoint_id": "vp04",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 30.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 62.5,
+     "variance": 7.5,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#017",
+  "result": {
+   "seq": 17,
+   "capture_id": "r3_vp05",
+   "timestamp": "2026-12-05T17:40:00+05:30",
+   "round_id": "r3",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 30.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 62.5,
+     "variance": 7.5,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#018",
+  "result": {
+   "seq": 18,
+   "capture_id": "r3_vp06",
+   "timestamp": "2026-12-05T17:42:20+05:30",
+   "round_id": "r3",
+   "viewpoint_id": "vp06",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 92.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 70,
+     "planned": 30.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 62.5,
+     "variance": 7.5,
+     "status": "ahead"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#019",
+  "result": {
+   "seq": 19,
+   "capture_id": "r4_vp01",
+   "timestamp": "2026-12-06T17:30:40+05:30",
+   "round_id": "r4",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "plaster",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 40.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 75.0,
+     "variance": -5.0,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#020",
+  "result": {
+   "seq": 20,
+   "capture_id": "r4_vp02",
+   "timestamp": "2026-12-06T17:33:00+05:30",
+   "round_id": "r4",
+   "viewpoint_id": "vp02",
+   "inspection_status": "processed",
+   "change": "cannot_tell",
+   "stage": null,
+   "confidence": 0.0,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 40.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 75.0,
+     "variance": -5.0,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#021",
+  "result": {
+   "seq": 21,
+   "capture_id": "r4_vp03",
+   "timestamp": "2026-12-06T17:35:20+05:30",
+   "round_id": "r4",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [
+    "unexpected_change"
+   ],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.501,
+   "lidar_moved": true,
+   "reason": "",
+   "notification_status": "queued",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 40.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 75.0,
+     "variance": -5.0,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#022",
+  "result": {
+   "seq": 22,
+   "capture_id": "r4_vp04",
+   "timestamp": "2026-12-06T17:37:40+05:30",
+   "round_id": "r4",
+   "viewpoint_id": "vp04",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 40.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 75.0,
+     "variance": -5.0,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#023",
+  "result": {
+   "seq": 23,
+   "capture_id": "r4_vp05",
+   "timestamp": "2026-12-06T17:40:00+05:30",
+   "round_id": "r4",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.013,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 40.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 75.0,
+     "variance": -5.0,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#024",
+  "result": {
+   "seq": 24,
+   "capture_id": "r4_vp06",
+   "timestamp": "2026-12-06T17:42:20+05:30",
+   "round_id": "r4",
+   "viewpoint_id": "vp06",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 50.0,
+   "depth_change_m": 0.019,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 40.0,
+     "variance": 50.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 75.0,
+     "variance": -5.0,
+     "status": "on plan"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#025",
+  "result": {
+   "seq": 25,
+   "capture_id": "r5_vp01",
+   "timestamp": "2026-12-07T17:30:40+05:30",
+   "round_id": "r5",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [
+    "stage_backwards"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 50.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 87.5,
+     "variance": -17.5,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#026",
+  "result": {
+   "seq": 26,
+   "capture_id": "r5_vp02",
+   "timestamp": "2026-12-07T17:33:00+05:30",
+   "round_id": "r5",
+   "viewpoint_id": "vp02",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.014,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 50.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 87.5,
+     "variance": -17.5,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#027",
+  "result": {
+   "seq": 27,
+   "capture_id": "r5_vp03",
+   "timestamp": "2026-12-07T17:35:20+05:30",
+   "round_id": "r5",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.014,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 50.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 87.5,
+     "variance": -17.5,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#028",
+  "result": {
+   "seq": 28,
+   "capture_id": "r5_vp04",
+   "timestamp": "2026-12-07T17:37:40+05:30",
+   "round_id": "r5",
+   "viewpoint_id": "vp04",
+   "inspection_status": "processed",
+   "change": "cannot_tell",
+   "stage": null,
+   "confidence": 0.3,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 50.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 87.5,
+     "variance": -17.5,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#029",
+  "result": {
+   "seq": 29,
+   "capture_id": "r5_vp05",
+   "timestamp": "2026-12-07T17:40:00+05:30",
+   "round_id": "r5",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [
+    "work_stalled"
+   ],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "notification_status": "queued",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 50.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 87.5,
+     "variance": -17.5,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#030",
+  "result": {
+   "seq": 30,
+   "capture_id": "r5_vp06",
+   "timestamp": "2026-12-07T17:42:20+05:30",
+   "round_id": "r5",
+   "viewpoint_id": "vp06",
+   "inspection_status": "not_inspected",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "path blocked",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 50.0,
+     "variance": 40.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 87.5,
+     "variance": -17.5,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#031",
+  "result": {
+   "seq": 31,
+   "capture_id": "r6_vp03",
+   "timestamp": "2026-12-08T09:35:20+05:30",
+   "round_id": "r6",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#032",
+  "result": {
+   "seq": 32,
+   "capture_id": "r6_vp01",
+   "timestamp": "2026-12-08T09:30:40+05:30",
+   "round_id": "r6",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "cannot_tell",
+   "stage": null,
+   "confidence": 0.0,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#033",
+  "result": {
+   "seq": 33,
+   "capture_id": "r6_vp02",
+   "timestamp": "2026-12-08T09:33:00+05:30",
+   "round_id": "r6",
+   "viewpoint_id": "vp02",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.55,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#034",
+  "result": {
+   "seq": 34,
+   "capture_id": "r6_vp05",
+   "timestamp": "2026-12-08T09:40:00+05:30",
+   "round_id": "r6",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [
+    "lidar_fault"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": 18.0,
+   "depth_change_m": 0.02,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#035",
+  "result": {
+   "seq": 35,
+   "capture_id": "r6_vp04",
+   "timestamp": "2026-12-08T09:37:40+05:30",
+   "round_id": "r6",
+   "viewpoint_id": "vp04",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.014,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#036",
+  "result": {
+   "seq": 36,
+   "capture_id": "r7_vp01",
+   "timestamp": "2026-12-08T17:30:40+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "plaster",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#037",
+  "result": {
+   "seq": 37,
+   "capture_id": "r7_vp01",
+   "timestamp": "2026-12-08T17:30:40+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp01",
+   "inspection_status": "duplicate",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#038",
+  "result": {
+   "seq": 38,
+   "capture_id": "r6_vp06",
+   "timestamp": "2026-12-08T09:42:20+05:30",
+   "round_id": "r6",
+   "viewpoint_id": "vp06",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [
+    "late_row"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#039",
+  "result": {
+   "seq": 39,
+   "capture_id": "r7_vp02",
+   "timestamp": "2026-12-08T17:33:00+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp02",
+   "inspection_status": "rejected",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [
+    "photo_unreadable"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#040",
+  "result": {
+   "seq": 40,
+   "capture_id": "r7_vp03",
+   "timestamp": "2026-12-08T17:35:20+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [
+    "lidar_unavailable"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#041",
+  "result": {
+   "seq": 41,
+   "capture_id": "r7_vp04",
+   "timestamp": "",
+   "round_id": "r7",
+   "viewpoint_id": "vp04",
+   "inspection_status": "rejected",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [
+    "missing_timestamp"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#042",
+  "result": {
+   "seq": 42,
+   "capture_id": "r7_vp05",
+   "timestamp": "2026-12-01T03:12:00+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [
+    "clock_suspect"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.018,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#043",
+  "result": {
+   "seq": 43,
+   "capture_id": "r7_vp06",
+   "timestamp": "2026-12-08T17:42:20+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp06",
+   "inspection_status": "processed",
+   "change": "cannot_tell",
+   "stage": null,
+   "confidence": 0.3,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.014,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#044",
+  "result": {
+   "seq": 44,
+   "capture_id": "r7_vp99",
+   "timestamp": "2026-12-08T17:44:40+05:30",
+   "round_id": "r7",
+   "viewpoint_id": "vp99",
+   "inspection_status": "rejected",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [
+    "unknown_viewpoint"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 60.0,
+     "variance": 30.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#045",
+  "result": {
+   "seq": 45,
+   "capture_id": "r8_vp01",
+   "timestamp": "2026-12-09T17:30:40+05:30",
+   "round_id": "r8",
+   "viewpoint_id": "vp01",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "plaster",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.018,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 70.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#046",
+  "result": {
+   "seq": 46,
+   "capture_id": "r8_vp02",
+   "timestamp": "2026-12-09T17:33:00+05:30",
+   "round_id": "r8",
+   "viewpoint_id": "vp02",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": "brickwork",
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.017,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 70.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#047",
+  "result": {
+   "seq": 47,
+   "capture_id": "r8_vp03",
+   "timestamp": "2026-12-09T17:35:20+05:30",
+   "round_id": "r8",
+   "viewpoint_id": "vp03",
+   "inspection_status": "processed",
+   "change": "changed",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [
+    "unexpected_change"
+   ],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.015,
+   "lidar_moved": false,
+   "reason": "",
+   "notification_status": "queued",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 70.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture",
+   "notification_test": "ntfy_down_simulated"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#048",
+  "result": {
+   "seq": 48,
+   "capture_id": "r8_vp04",
+   "timestamp": "2026-12-09T17:37:40+05:30",
+   "round_id": "r8",
+   "viewpoint_id": "vp04",
+   "inspection_status": "rejected",
+   "change": null,
+   "stage": null,
+   "confidence": null,
+   "flags": [
+    "invalid_lidar_value"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": null,
+   "depth_change_m": null,
+   "lidar_moved": null,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 70.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#049",
+  "result": {
+   "seq": 49,
+   "capture_id": "r8_vp05",
+   "timestamp": "2026-12-09T17:40:00+05:30",
+   "round_id": "r8",
+   "viewpoint_id": "vp05",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.016,
+   "lidar_moved": false,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 70.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ },
+ {
+  "run_id": "fixture-01",
+  "record_id": "ROW#050",
+  "result": {
+   "seq": 50,
+   "capture_id": "r8_vp06",
+   "timestamp": "2026-12-09T17:42:20+05:30",
+   "round_id": "r8",
+   "viewpoint_id": "vp06",
+   "inspection_status": "processed",
+   "change": "unchanged",
+   "stage": null,
+   "confidence": 0.95,
+   "flags": [
+    "camera_lidar_disagree"
+   ],
+   "alerts": [],
+   "lidar_valid_pct": 98.0,
+   "depth_change_m": 0.137,
+   "lidar_moved": true,
+   "reason": "",
+   "progress": {
+    "east wall": {
+     "actual": 90,
+     "planned": 70.0,
+     "variance": 20.0,
+     "status": "ahead"
+    },
+    "north wall": {
+     "actual": 70,
+     "planned": 100,
+     "variance": -30,
+     "status": "behind"
+    }
+   },
+   "ai_mode": "fixture"
+  }
+ }
+]

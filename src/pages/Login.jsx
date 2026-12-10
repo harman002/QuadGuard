@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import {
-  Mail,
+  User,
   Lock,
   Eye,
   EyeOff
@@ -33,7 +33,7 @@ function LoginLogo() {
 }
 
 export default function Login({ onLogin }) {
-  const [email, setEmail] = useState("");
+  const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
   const [error, setError] = useState("");
@@ -46,7 +46,7 @@ export default function Login({ onLogin }) {
     setLoading(true);
 
     try {
-      const result = await onLogin(email, password);
+      const result = await onLogin(username, password);
 
       if (result) {
         setError(result);
@@ -78,20 +78,20 @@ export default function Login({ onLogin }) {
 
           <div>
             <label className="mb-2 block text-sm font-semibold text-slate-700">
-              Email Address
+              Username
             </label>
 
             <div className="relative">
-              <Mail
+              <User
                 size={18}
                 className="absolute left-3 top-1/2 -translate-y-1/2 text-slate-400"
               />
 
               <input
-                type="email"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                placeholder="Enter your email"
+                type="text"
+                value={username}
+                onChange={(e) => setUsername(e.target.value)}
+                placeholder="Enter your username"
                 required
                 autoComplete="username"
                 className="w-full rounded-lg border border-slate-300 py-3 pl-10 pr-4 text-sm outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-100"

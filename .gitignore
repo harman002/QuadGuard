@@ -30,3 +30,8 @@ backend/.env.*
 
 # Backend dependencies
 backend/node_modules/
+
+# Frontend env files (keep the example)
+.env
+.env.*
+!.env.example

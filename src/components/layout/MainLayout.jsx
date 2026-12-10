@@ -1,90 +1,48 @@
-
 import { useState } from "react";
 import { useLocation } from "react-router-dom";
 import { Menu } from "lucide-react";
 
 import Sidebar from "./Sidebar";
+import { MENU } from "../../lib/menu";
+import { siteTime } from "../../lib/format";
 
-const pageNames = {
-  "/": "Dashboard",
-  "/site-mapping": "Site Mapping",
-  "/site-progress": "Site Progress",
-  "/reports": "Reports",
-  "/alerts": "Alerts",
-  "/settings": "Settings",
-  "/users": "User Management",
-};
-
-function Layout({ user, onLogout, children }) {
+function Layout({ user, runs, runId, onRunChange, onLogout, children }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
-
-  const currentPage = pageNames[location.pathname] || "Dashboard";
+  const page = MENU.find((m) => m.path === location.pathname)?.name || "Overview";
 
   return (
     <div className="min-h-screen bg-[#F8FAFC]">
+      <Sidebar user={user} isOpen={mobileOpen} onClose={() => setMobileOpen(false)} onLogout={onLogout} />
 
-      {/* Separate Sidebar Component */}
-      <Sidebar
-        user={user}
-        isOpen={mobileOpen}
-        onClose={() => setMobileOpen(false)}
-        onLogout={onLogout}
-      />
-
-      {/* Main Dashboard Area */}
       <div className="min-h-screen lg:ml-64">
-
-        {/* Topbar */}
-        <header className="sticky top-0 z-30 flex h-16 items-center justify-between border-b border-slate-200 bg-white px-5 shadow-sm lg:px-8">
-
+        <header className="sticky top-0 z-30 flex min-h-16 flex-wrap items-center justify-between gap-3 border-b border-slate-200 bg-white px-5 py-2 shadow-sm lg:px-8">
           <div className="flex items-center gap-3">
-
-            {/* Mobile Menu Button */}
-            <button
-              onClick={() => setMobileOpen(true)}
-              className="rounded-lg p-2 text-slate-600 transition hover:bg-slate-100 lg:hidden"
-              aria-label="Open sidebar"
-            >
+            <button onClick={() => setMobileOpen(true)} className="rounded-lg p-2 text-slate-600 hover:bg-slate-100 lg:hidden" aria-label="Open menu">
               <Menu size={23} />
             </button>
-
-            <div>
-              <h2 className="text-lg font-bold text-[#101d38]">
-                {currentPage}
-              </h2>
-
-              <p className="hidden text-xs text-slate-400 sm:block">
-                QuadGuard / {currentPage}
-              </p>
-            </div>
+            <h2 className="text-lg font-bold text-[#101d38]">{page}</h2>
           </div>
 
-          {/* Header Profile */}
-          <div className="flex items-center gap-3">
-            <div className="hidden text-right sm:block">
-              <p className="text-sm font-semibold text-slate-700">
-                {user?.name}
-              </p>
-
-              <p className="text-xs text-slate-400">
-                {user?.role === "admin"
-                  ? "Administrator"
-                  : "Project Manager"}
-              </p>
-            </div>
-
-            <div className="flex h-9 w-9 items-center justify-center rounded-full bg-blue-100 font-bold text-blue-700">
-              {(user?.name || "U").charAt(0).toUpperCase()}
-            </div>
-          </div>
+          <label className="flex items-center gap-2 text-sm text-slate-600">
+            <span className="hidden sm:inline">Run</span>
+            <select
+              value={runId || ""}
+              onChange={(e) => onRunChange(e.target.value)}
+              disabled={!runs.length}
+              className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
+            >
+              {!runs.length && <option value="">No runs yet</option>}
+              {runs.map((r) => (
+                <option key={r.run_id} value={r.run_id}>
+                  {r.run_id} · {r.rows} rows · {siteTime(r.last_time)}
+                </option>
+              ))}
+            </select>
+          </label>
         </header>
 
-        {/* Page Content */}
-        <main className="min-w-0 p-4 sm:p-6 lg:p-8">
-          {children}
-        </main>
-
+        <main className="min-w-0 p-4 sm:p-6 lg:p-8">{children}</main>
       </div>
     </div>
   );

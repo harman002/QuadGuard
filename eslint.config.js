@@ -18,4 +18,9 @@ export default defineConfig([
       parserOptions: { ecmaFeatures: { jsx: true } },
     },
   },
+  {
+    // Express backend runs on Node, not in the browser
+    files: ['backend/**/*.js'],
+    languageOptions: { globals: globals.node },
+  },
 ])
