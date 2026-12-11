@@ -27,7 +27,7 @@ function TaskProgress({ p }) {
 }
 
 export default function Overview() {
-  const { runId } = useRun();
+  const { runId, live } = useRun();
   const { data: i, error, loading, updatedAt } = useApi(() => getInsights(runId), runId, 5000);
   const c = i?.status_counts || {};
 
@@ -37,7 +37,8 @@ export default function Overview() {
         <div className="space-y-6">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <p className="text-sm text-slate-500">
-              Run <b className="text-slate-700">{i.run_id}</b> · last inspection {siteTime(i.last_time)} · AI mode{" "}
+              {live && <Badge tone="red">● LIVE</Badge>} Run <b className="text-slate-700">{i.run_id}</b> · {i.rows}/50 rows · last inspection {siteTime(i.last_time)}
+              {i.last_received && ` · received ${new Date(i.last_received).toLocaleTimeString()}`} · AI mode{" "}
               <Badge tone={i.ai_mode === "live" ? "green" : "amber"}>{i.ai_mode || "—"}</Badge>
             </p>
             <span className="flex items-center gap-2">

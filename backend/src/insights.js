@@ -14,13 +14,22 @@ export function listRuns(items) {
   const runs = new Map();
   for (const i of items) {
     if (!i.record_id?.startsWith("ROW#")) continue;
-    const r = runs.get(i.run_id) || { run_id: i.run_id, rows: 0, last_time: null };
+    const r = runs.get(i.run_id) || { run_id: i.run_id, rows: 0, last_time: null, last_received: null };
     r.rows += 1;
     const ts = i.result?.timestamp;
     if (ts && (!r.last_time || Date.parse(ts) > Date.parse(r.last_time))) r.last_time = ts;
+    // processed_at = when the cloud processed the row (wall clock); used to find the live run
+    const at = i.result?.processed_at;
+    if (at && (!r.last_received || at > r.last_received)) r.last_received = at;
     runs.set(i.run_id, r);
   }
-  return [...runs.values()].sort((a, b) => String(b.last_time).localeCompare(String(a.last_time)) || a.run_id.localeCompare(b.run_id));
+  // Newest received run first; older runs without processed_at follow, by robot time.
+  return [...runs.values()].sort(
+    (a, b) =>
+      String(b.last_received || "").localeCompare(String(a.last_received || "")) ||
+      String(b.last_time).localeCompare(String(a.last_time)) ||
+      a.run_id.localeCompare(b.run_id)
+  );
 }
 
 export function inspectionView(r) {
@@ -40,7 +49,9 @@ export function inspectionView(r) {
     depth_change_m: r.depth_change_m ?? null,
     lidar_moved: r.lidar_moved ?? null,
     reason: r.reason || "",
-    ai_mode: r.ai_mode || null
+    ai_mode: r.ai_mode || null,
+    processed_at: r.processed_at || null,
+    notification_status: r.notification_status || null
   };
 }
 
@@ -91,6 +102,7 @@ export function buildInsights(runId, rows, acks = []) {
     run_id: runId,
     rows: rows.length,
     ai_mode: modes.length === 0 ? null : modes.length === 1 ? modes[0] : "mixed",
+    last_received: rows.map((r) => r.processed_at).filter(Boolean).sort().pop() || null,
     last_time: rows.map((r) => r.timestamp).filter(Boolean).sort((a, b) => Date.parse(a) - Date.parse(b)).pop() || null,
     status_counts,
     flagged: rows.filter((r) => (r.flags || []).length > 0).length,

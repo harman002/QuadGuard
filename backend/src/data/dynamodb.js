@@ -48,7 +48,7 @@ export function createDynamoStore({ tableName, awsRegion, env }) {
           new ScanCommand({
             TableName: tableName,
             FilterExpression: "begins_with(record_id, :p)",
-            ProjectionExpression: "run_id, record_id, #res.#ts",
+            ProjectionExpression: "run_id, record_id, #res.#ts, #res.processed_at",
             ExpressionAttributeNames: { "#res": "result", "#ts": "timestamp" },
             ExpressionAttributeValues: { ":p": "ROW#" },
             ExclusiveStartKey

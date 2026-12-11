@@ -1,8 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useState } from "react";
 import { Routes, Route, Navigate } from "react-router-dom";
 
-import { login, logout, savedUser, getRuns, errorMessage } from "./services/api";
-import { RunContext } from "./lib/run";
+import { login, logout, savedUser, getRuns, errorMessage, wakeUp } from "./services/api";
+import { RunContext, LIVE } from "./lib/run";
 import Layout from "./components/layout/MainLayout";
 import Login from "./pages/Login";
 import Overview from "./pages/Overview";
@@ -13,17 +13,23 @@ import Reports from "./pages/Reports";
 // The chart library is large, so the Progress page loads only when opened.
 const Progress = lazy(() => import("./pages/Progress"));
 
-const RUN_KEY = "quadguardRun";
+const RUN_KEY = "quadguardRunChoice"; // new key so everyone starts on Live
 
 export default function App() {
   const [user, setUser] = useState(savedUser);
   const [runs, setRuns] = useState([]);
   const [runsError, setRunsError] = useState("");
-  const [runId, setRunId] = useState(() => localStorage.getItem(RUN_KEY));
+  // Default: follow the live (newest) run. A run picked by hand stays selected.
+  const [choice, setChoice] = useState(() => localStorage.getItem(RUN_KEY) || LIVE);
 
   const handleLogout = useCallback(() => {
     logout();
     setUser(null);
+  }, []);
+
+  // Wake the backend while the user is still typing their password.
+  useEffect(() => {
+    wakeUp();
   }, []);
 
   useEffect(() => {
@@ -31,7 +37,7 @@ export default function App() {
     return () => window.removeEventListener("quadguard:logout", handleLogout);
   }, [handleLogout]);
 
-  // Load the run list after login and every 30 s, so new runs appear while the robot is sending.
+  // Load the run list after login and every 10 s, so a new robot run shows up almost at once.
   useEffect(() => {
     if (!user) return;
     let cancelled = false;
@@ -41,11 +47,10 @@ export default function App() {
           if (cancelled) return;
           setRuns(list);
           setRunsError("");
-          setRunId((cur) => (cur && list.some((r) => r.run_id === cur) ? cur : list[0]?.run_id || null));
         })
         .catch((err) => !cancelled && setRunsError(errorMessage(err)));
     load();
-    const t = setInterval(load, 30000);
+    const t = setInterval(load, 10000);
     return () => {
       cancelled = true;
       clearInterval(t);
@@ -53,10 +58,12 @@ export default function App() {
   }, [user]);
 
   useEffect(() => {
-    if (runId) localStorage.setItem(RUN_KEY, runId);
-  }, [runId]);
+    localStorage.setItem(RUN_KEY, choice);
+  }, [choice]);
 
-  const ctx = useMemo(() => ({ runId, runs, user }), [runId, runs, user]);
+  const runId = choice === LIVE || !runs.some((r) => r.run_id === choice) ? runs[0]?.run_id || null : choice;
+
+  const ctx = useMemo(() => ({ runId, runs, user, live: choice === LIVE }), [runId, runs, user, choice]);
 
   const handleLogin = async (username, password) => {
     try {
@@ -71,7 +78,7 @@ export default function App() {
 
   return (
     <RunContext.Provider value={ctx}>
-      <Layout user={user} runs={runs} runId={runId} onRunChange={setRunId} onLogout={handleLogout}>
+      <Layout user={user} runs={runs} choice={choice} runId={runId} onRunChange={setChoice} onLogout={handleLogout}>
         {runsError && <div className="mb-4 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-700">{runsError}</div>}
         {!runsError && runs.length === 0 ? (
           <p className="text-sm text-slate-500">No inspection runs found yet. Start the robot simulator to send data.</p>

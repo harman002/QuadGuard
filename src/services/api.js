@@ -7,7 +7,13 @@ if (!BASE) console.error("VITE_API_URL is not set. Copy .env.example to .env.loc
 export const TOKEN_KEY = "quadguardToken";
 export const USER_KEY = "quadguardUser";
 
-const api = axios.create({ baseURL: `${BASE}/api`, timeout: 20000 });
+// Render's free plan sleeps when idle and needs up to ~60 s to wake up, so wait long enough.
+const api = axios.create({ baseURL: `${BASE}/api`, timeout: 90000 });
+
+// Start waking the backend as soon as the app opens (e.g. on the login page). Errors are ignored.
+export function wakeUp() {
+  return api.get("/health").catch(() => {});
+}
 
 api.interceptors.request.use((config) => {
   const token = sessionStorage.getItem(TOKEN_KEY);
@@ -28,8 +34,11 @@ api.interceptors.response.use(
   }
 );
 
-export const errorMessage = (err) =>
-  err?.response?.data?.message || (err?.response ? `Request failed (${err.response.status})` : "Cannot reach the QuadGuard API");
+export function errorMessage(err) {
+  if (err?.response) return err.response.data?.message || `Request failed (${err.response.status})`;
+  if (err?.code === "ECONNABORTED") return "The QuadGuard server is still waking up. Please try again in a moment.";
+  return "Cannot reach the QuadGuard API. If it was idle it may be waking up; please try again in a minute.";
+}
 
 const enc = encodeURIComponent;
 

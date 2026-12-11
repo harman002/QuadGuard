@@ -10,7 +10,7 @@ const selectCls = "rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-
 
 export default function Inspections() {
   const { runId } = useRun();
-  const { data, error, loading, updatedAt, reload } = useApi(() => getInspections(runId), runId);
+  const { data, error, loading, updatedAt, reload } = useApi(() => getInspections(runId), runId, 5000);
   const [viewpoint, setViewpoint] = useState("");
   const [status, setStatus] = useState("");
   const [flaggedOnly, setFlaggedOnly] = useState(false);

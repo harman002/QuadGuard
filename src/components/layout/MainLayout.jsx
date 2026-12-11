@@ -5,8 +5,9 @@ import { Menu } from "lucide-react";
 import Sidebar from "./Sidebar";
 import { MENU } from "../../lib/menu";
 import { siteTime } from "../../lib/format";
+import { LIVE } from "../../lib/run";
 
-function Layout({ user, runs, runId, onRunChange, onLogout, children }) {
+function Layout({ user, runs, choice, runId, onRunChange, onLogout, children }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const location = useLocation();
   const page = MENU.find((m) => m.path === location.pathname)?.name || "Overview";
@@ -27,12 +28,13 @@ function Layout({ user, runs, runId, onRunChange, onLogout, children }) {
           <label className="flex items-center gap-2 text-sm text-slate-600">
             <span className="hidden sm:inline">Run</span>
             <select
-              value={runId || ""}
+              value={choice === LIVE ? LIVE : runId || ""}
               onChange={(e) => onRunChange(e.target.value)}
               disabled={!runs.length}
               className="rounded-lg border border-slate-300 bg-white px-3 py-1.5 text-sm text-slate-800 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100"
             >
               {!runs.length && <option value="">No runs yet</option>}
+              {runs.length > 0 && <option value={LIVE}>● Live – newest run ({runs[0].run_id})</option>}
               {runs.map((r) => (
                 <option key={r.run_id} value={r.run_id}>
                   {r.run_id} · {r.rows} rows · {siteTime(r.last_time)}
